@@ -13,7 +13,26 @@
     "artist": "KangBao15",
     "audio": "Anh_Bắc_Vô_Gia_Cư_2.mp3",
     "cover": "",
-    "youtube": "https://www.youtube.com/watch?v=bonmRcOpqJI",
+    "youtube": "",
+    "description": "Bản nhạc của KangBao15.",
+    "isNew": true
+  },
+   {
+    "title": "Chủ nhật mùa đông",
+    "artist": "KangBao15",
+    "audio": "Chủ nhật mùa đông.mp3",
+    "cover": "",
+    "youtube": "",
+    "description": "Bản nhạc mới của KangBao15.",
+    "isNew": true
+  },
+    {
+    "title": "Mộng Cạn Tình Tan",
+    "artist": "KangBao15",
+    "audio": "Mộng Cạn Tình Tan.mp3",
+    "cover": "",
+    "youtube": "",
     "description": "Bản nhạc mới của KangBao15.",
     "isNew": true
   }
+  
