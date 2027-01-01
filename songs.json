@@ -20,7 +20,7 @@
    {
     "title": "Chủ nhật mùa đông",
     "artist": "KangBao15",
-    "audio": "Chủ nhật mùa đông.mp3",
+    "audio": "Chủ_nhật_mùa_đông.mp3",
     "cover": "",
     "youtube": "",
     "description": "Bản nhạc mới của KangBao15.",
@@ -29,7 +29,16 @@
     {
     "title": "Mộng Cạn Tình Tan",
     "artist": "KangBao15",
-    "audio": "Mộng Cạn Tình Tan.mp3",
+    "audio": "Mộng_Cạn_Tình_Tan.mp3",
+    "cover": "",
+    "youtube": "",
+    "description": "Bản nhạc mới của KangBao15.",
+    "isNew": true
+  },
+    {
+    "title": "Say mê rồi",
+    "artist": "KangBao15",
+    "audio": "Say_mê_rồi.mp3",
     "cover": "",
     "youtube": "",
     "description": "Bản nhạc mới của KangBao15.",
